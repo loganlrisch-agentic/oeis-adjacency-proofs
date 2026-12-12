@@ -1,0 +1,44 @@
+A268622 A268628 k=2 atmost -> PROVED via vector identity (lumped dim 8, 0s)
+A268623 A268628 k=3 atmost -> PROVED via vector identity (lumped dim 20, 0s)
+A268624 A268628 k=4 atmost -> PROVED via vector identity (lumped dim 50, 0s)
+A268625 A268628 k=5 atmost -> PROVED via observability (lumped dim 140, checked n=11..150 exactly, 0s)
+A268626 A268628 k=6 atmost -> PROVED via vector identity (lumped dim 392, 0s)
+A268627 A268628 k=7 atmost -> vector identity fails; observability check too large (lumped dim 1148) - numerically verified only
+A268633 A268639 k=2 exact -> PROVED via vector identity (lumped dim 8, 0s)
+A268634 A268639 k=3 exact -> PROVED via vector identity (lumped dim 20, 0s)
+A268635 A268639 k=4 exact -> PROVED via vector identity (lumped dim 50, 0s)
+A268636 A268639 k=5 exact -> PROVED via observability (lumped dim 140, checked n=11..150 exactly, 0s)
+A268637 A268639 k=6 exact -> PROVED via vector identity (lumped dim 392, 0s)
+A268638 A268639 k=7 exact -> vector identity fails; observability check too large (lumped dim 1148) - numerically verified only
+A268744 A268750 k=2 atmost -> PROVED via vector identity (lumped dim 6, 0s)
+A268745 A268750 k=3 atmost -> PROVED via vector identity (lumped dim 12, 0s)
+A268746 A268750 k=4 atmost -> PROVED via vector identity (lumped dim 20, 0s)
+A268747 A268750 k=5 atmost -> PROVED via vector identity (lumped dim 40, 0s)
+A268748 A268750 k=6 atmost -> PROVED via observability (lumped dim 72, checked n=23..94 exactly, 0s)
+A268749 A268750 k=7 atmost -> PROVED via vector identity (lumped dim 144, 0s)
+A269091 A269097 k=2 exact -> PROVED via vector identity (lumped dim 6, 0s)
+A269092 A269097 k=3 exact -> PROVED via vector identity (lumped dim 14, 0s)
+A269093 A269097 k=4 exact -> PROVED via vector identity (lumped dim 48, 0s)
+A269094 A269097 k=5 exact -> PROVED via vector identity (lumped dim 152, 0s)
+A269095 A269097 k=6 exact -> PROVED via vector identity (lumped dim 576, 1s)
+A269096 A269097 k=7 exact -> no recurrence listed
+A269103 A269109 k=2 atmost -> PROVED via vector identity (lumped dim 6, 0s)
+A269104 A269109 k=3 atmost -> PROVED via vector identity (lumped dim 14, 0s)
+A269105 A269109 k=4 atmost -> PROVED via vector identity (lumped dim 48, 0s)
+A269106 A269109 k=5 atmost -> PROVED via vector identity (lumped dim 152, 0s)
+A269107 A269109 k=6 atmost -> PROVED via vector identity (lumped dim 576, 1s)
+A269108 A269109 k=7 atmost -> no recurrence listed
+A269760 A269767 k=1 exact -> PROVED via vector identity (lumped dim 2, 0s)
+A269761 A269767 k=2 exact -> PROVED via vector identity (lumped dim 6, 0s)
+A269762 A269767 k=3 exact -> PROVED via vector identity (lumped dim 16, 0s)
+A269763 A269767 k=4 exact -> PROVED via vector identity (lumped dim 64, 0s)
+A269764 A269767 k=5 exact -> PROVED via vector identity (lumped dim 264, 1s)
+A269765 A269767 k=6 exact -> no recurrence listed
+A269766 A269767 k=7 exact -> no recurrence listed
+A269895 A269902 k=1 exact -> PROVED via vector identity (lumped dim 4, 0s)
+A269896 A269902 k=2 exact -> PROVED via vector identity (lumped dim 10, 0s)
+A269897 A269902 k=3 exact -> PROVED via vector identity (lumped dim 34, 0s)
+A269898 A269902 k=4 exact -> PROVED via vector identity (lumped dim 138, 0s)
+A269899 A269902 k=5 exact -> PROVED via vector identity (lumped dim 684, 3s)
+A269900 A269902 k=6 exact -> no recurrence listed
+A269901 A269902 k=7 exact -> no recurrence listed
